@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "HSBC Branch Finder",
+    "slug": "hsbc-branch-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#DB0011"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to show nearby branches and ATMs."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#DB0011"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    }
+  }
+}
+
